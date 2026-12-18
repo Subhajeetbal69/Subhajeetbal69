@@ -43,5 +43,3 @@ Git, GitHub, Linux, VS Code
 ---
 
 **Interested in engineering systems that are intelligent, efficient, and built to perform.**
-
-\</div>
