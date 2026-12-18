@@ -1,5 +1,3 @@
-\<div align="center">
-
 # Subhajeet Bal
 
 **Computer Science Undergraduate | NIT Rourkela**
@@ -7,12 +5,6 @@
 AI Engineering   •   Backend Systems   •   Ultra-Low-Latency Engineering
 
 Building intelligent applications and exploring the engineering behind scalable, efficient, and performance-critical systems.
-
-\<br/>
-
-\<a href="[https://www.linkedin.com/in/subhajeet-bal/](https://www.linkedin.com/in/subhajeet-bal/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://github.com/Subhajeetbal69](https://github.com/Subhajeetbal69)">   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square\&logo=github\&logoColor=white)" /> \</a>
-
-\</div>
 
 ---
 
@@ -35,15 +27,11 @@ My interests lie at the intersection of artificial intelligence, backend infrast
 
 **Programming Languages**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,js,ts,cpp](https://skillicons.dev/icons?i=python,js,ts,cpp)" />
-\</p>
+Python, JavaScript, TypeScript, C++
 
 **Developer Tools & Platforms**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode](https://skillicons.dev/icons?i=git,github,linux,vscode)" />
-\</p>
+Git, GitHub, Linux, VS Code
 
 ### Current Learning Focus
 
@@ -53,8 +41,6 @@ My interests lie at the intersection of artificial intelligence, backend infrast
 - Strengthening algorithmic problem-solving through competitive programming.
 
 ---
-
-\<div align="center">
 
 **Interested in engineering systems that are intelligent, efficient, and built to perform.**
 
